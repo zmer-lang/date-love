@@ -37,7 +37,13 @@
           <a class="hero-button" href="#invitation">Répondre à l'invitation</a>
         </div>
 
-        <div class="love-card" aria-label="Carte romantique animée">
+        <div class="love-card illustrated-card" aria-label="Carte romantique animée">
+          <img
+            class="hero-art"
+            src="assets/romantic-date-hero.png"
+            alt="Table romantique d'anniversaire à Paris avec gâteau, fleurs et bougies"
+          />
+          <div class="art-glow"></div>
           <div class="moon">🌙</div>
           <div class="heart-orbit">
             <span>💞</span>
@@ -80,6 +86,10 @@
 
           <div class="form-step is-active" data-step="0">
             <p class="step-kiss">Étape 1/5 · On bloque le moment parfait 💗</p>
+            <div class="step-illustration">
+              <span>🗓️</span>
+              <strong>Choisis le moment où ton sourire sera disponible.</strong>
+            </div>
             <div class="two-columns">
               <label for="dateChoice">
                 Date disponible
@@ -94,6 +104,10 @@
 
           <div class="form-step" data-step="1">
             <p class="step-kiss">Étape 2/5 · Madame choisit le menu 🍽️</p>
+            <div class="step-illustration food">
+              <span>🍣</span>
+              <strong>Le repas, c'est toi qui décides. Moi je valide.</strong>
+            </div>
             <label for="foodChoice">
               Qu'est-ce que tu veux manger ?
               <select id="foodChoice" name="food" required>
@@ -110,6 +124,10 @@
 
           <div class="form-step" data-step="2">
             <p class="step-kiss">Étape 3/5 · On choisit l'ambiance ✨</p>
+            <div class="step-illustration vibe">
+              <span>🕯️</span>
+              <strong>Une ambiance douce, belle, et faite pour toi.</strong>
+            </div>
             <label for="vibeChoice">
               Ambiance du date
               <select id="vibeChoice" name="vibe" required>
@@ -125,6 +143,10 @@
 
           <div class="form-step" data-step="3">
             <p class="step-kiss">Étape 4/5 · Les raisons du oui 💞</p>
+            <div class="step-illustration reasons">
+              <span>💌</span>
+              <strong>Quelques preuves que ce oui est une excellente idée.</strong>
+            </div>
             <fieldset>
               <legend>Pourquoi tu devrais dire oui ?</legend>
               <label class="check-row">
@@ -148,6 +170,10 @@
 
           <div class="form-step" data-step="4">
             <p class="step-kiss">Étape 5/5 · Dernier petit mot 💌</p>
+            <div class="step-illustration note">
+              <span>🎂</span>
+              <strong>Un dernier mot, puis je prépare la surprise.</strong>
+            </div>
             <label for="noteChoice">
               Petit message pour moi
               <textarea

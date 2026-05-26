@@ -196,16 +196,39 @@ legend {
   text-align: center;
 }
 
+.illustrated-card {
+  padding: 0;
+}
+
+.hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+}
+
+.art-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(43, 23, 35, 0.06), rgba(43, 23, 35, 0.5)),
+    radial-gradient(circle at 50% 58%, rgba(255, 255, 255, 0.16), transparent 34%);
+}
+
 .love-card::before {
   position: absolute;
   inset: 24px;
-  border: 1px dashed rgba(239, 95, 154, 0.42);
+  z-index: 1;
+  border: 1px dashed rgba(255, 255, 255, 0.72);
   border-radius: 24px;
   content: "";
 }
 
 .moon {
   position: absolute;
+  z-index: 2;
   top: 32px;
   right: 36px;
   font-size: 42px;
@@ -214,6 +237,7 @@ legend {
 
 .heart-orbit {
   position: absolute;
+  z-index: 2;
   inset: 76px 54px auto;
   height: 250px;
   animation: float 4.2s ease-in-out infinite;
@@ -231,18 +255,19 @@ legend {
 .portrait {
   display: grid;
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: min(230px, 68vw);
   aspect-ratio: 1;
-  margin: 110px auto 24px;
+  margin: 128px auto 24px;
   place-items: center;
   border: 14px solid rgba(255, 255, 255, 0.88);
   border-radius: 50%;
   color: white;
   background:
     radial-gradient(circle at 34% 24%, rgba(255, 255, 255, 0.72), transparent 20%),
-    linear-gradient(145deg, #ef5f9a, #8f3cff 48%, #f2b84b);
+    linear-gradient(145deg, rgba(239, 95, 154, 0.92), rgba(143, 60, 255, 0.88) 48%, rgba(242, 184, 75, 0.92));
   box-shadow: 0 22px 55px rgba(111, 29, 74, 0.25);
+  backdrop-filter: blur(6px);
 }
 
 .portrait span {
@@ -252,19 +277,31 @@ legend {
 
 .love-card p {
   position: relative;
-  z-index: 1;
+  z-index: 2;
+  width: fit-content;
   margin: 0 0 10px;
-  color: var(--rose-dark);
+  margin-inline: auto;
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: white;
+  background: rgba(111, 29, 74, 0.5);
   font-weight: 800;
+  backdrop-filter: blur(10px);
 }
 
 .love-card strong {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: block;
+  width: min(82%, 390px);
+  margin: 0 auto;
+  border-radius: 24px;
+  padding: 16px 18px;
   color: var(--berry);
+  background: rgba(255, 255, 255, 0.86);
   font-size: clamp(1.5rem, 3vw, 2.4rem);
   line-height: 1.15;
+  box-shadow: 0 18px 40px rgba(43, 23, 35, 0.22);
 }
 
 .message-band {
@@ -329,6 +366,57 @@ legend {
   margin: 0 0 18px;
   color: var(--rose-dark);
   font-weight: 900;
+}
+
+.step-illustration {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  border-radius: 24px;
+  padding: 18px;
+  background:
+    linear-gradient(135deg, rgba(255, 229, 240, 0.92), rgba(248, 237, 255, 0.9)),
+    url("assets/romantic-date-hero.png");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: screen;
+  box-shadow: 0 16px 34px rgba(111, 29, 74, 0.12);
+}
+
+.step-illustration span {
+  display: grid;
+  width: 70px;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 12px 24px rgba(111, 29, 74, 0.14);
+  font-size: 34px;
+}
+
+.step-illustration strong {
+  color: var(--berry);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.35;
+}
+
+.step-illustration.food {
+  background-position: 22% 76%;
+}
+
+.step-illustration.vibe {
+  background-position: 72% 40%;
+}
+
+.step-illustration.reasons {
+  background-position: 34% 42%;
+}
+
+.step-illustration.note {
+  background-position: 48% 54%;
 }
 
 label,
