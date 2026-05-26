@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sérine, accepte ce date ?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sparkles" aria-hidden="true">
+      <span>💖</span>
+      <span>✨</span>
+      <span>🌷</span>
+      <span>🎀</span>
+      <span>💌</span>
+      <span>🧁</span>
+      <span>💕</span>
+      <span>🌙</span>
+    </div>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="kicker">Une invitation spéciale pour toi</p>
+          <h1 id="hero-title">Joyeux anniversaire, Sérine 💗</h1>
+          <p class="hero-text">
+            Aujourd'hui, j'ai une mission très sérieuse: te faire sourire, te
+            souhaiter le plus beau des anniversaires et te demander un date
+            avec toute la douceur possible.
+          </p>
+          <a class="hero-button" href="#invitation">Répondre à l'invitation</a>
+        </div>
+
+        <div class="love-card" aria-label="Carte romantique animée">
+          <div class="moon">🌙</div>
+          <div class="heart-orbit">
+            <span>💞</span>
+            <span>✨</span>
+            <span>🌸</span>
+          </div>
+          <div class="portrait">
+            <span>S</span>
+          </div>
+          <p>Pour Sérine</p>
+          <strong>Est-ce que tu acceptes ce date ?</strong>
+        </div>
+      </section>
+
+      <section class="message-band">
+        <div>
+          <span class="tag">Anniversaire 🎂</span>
+          <h2>Que cette journée soit aussi belle que ton sourire.</h2>
+        </div>
+        <p>
+          Je te souhaite une année remplie de bonheur, de réussites, de fous
+          rires, de beaux souvenirs et de moments où tu te sens aimée comme tu
+          le mérites.
+        </p>
+      </section>
+
+      <section class="invitation-grid" id="invitation">
+        <form class="date-form" id="dateForm">
+          <div class="form-heading">
+            <span class="tag">Petit formulaire 💌</span>
+            <h2 id="stepTitle">Dis-moi quand je peux t'emmener</h2>
+            <div class="step-progress" aria-label="Progression du formulaire">
+              <span class="is-active"></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="form-step is-active" data-step="0">
+            <p class="step-kiss">Étape 1/5 · On bloque le moment parfait 💗</p>
+            <div class="two-columns">
+              <label for="dateChoice">
+                Date disponible
+                <input id="dateChoice" type="date" name="date" required />
+              </label>
+              <label for="timeChoice">
+                Heure parfaite
+                <input id="timeChoice" type="time" name="time" required />
+              </label>
+            </div>
+          </div>
+
+          <div class="form-step" data-step="1">
+            <p class="step-kiss">Étape 2/5 · Madame choisit le menu 🍽️</p>
+            <label for="foodChoice">
+              Qu'est-ce que tu veux manger ?
+              <select id="foodChoice" name="food" required>
+                <option value="">Choisis ton envie</option>
+                <option>Pizza chic 🍕</option>
+                <option>Sushi date 🍣</option>
+                <option>Pâtes italiennes 🍝</option>
+                <option>Burger gourmand 🍔</option>
+                <option>Crêpes sucrées 🥞</option>
+                <option>Surprise romantique ✨</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-step" data-step="2">
+            <p class="step-kiss">Étape 3/5 · On choisit l'ambiance ✨</p>
+            <label for="vibeChoice">
+              Ambiance du date
+              <select id="vibeChoice" name="vibe" required>
+                <option value="">Choisis l'ambiance</option>
+                <option>Restaurant romantique aux lumières douces 🕯️</option>
+                <option>Balade + dessert sous les étoiles 🌙</option>
+                <option>Cinéma cosy + repas après 🎬</option>
+                <option>Pique-nique fleuri 🌷</option>
+                <option>Je te laisse tout organiser 😌</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-step" data-step="3">
+            <p class="step-kiss">Étape 4/5 · Les raisons du oui 💞</p>
+            <fieldset>
+              <legend>Pourquoi tu devrais dire oui ?</legend>
+              <label class="check-row">
+                <input type="checkbox" name="reasons" value="Parce que je vais tout faire pour te faire sourire" checked />
+                Parce que je vais tout faire pour te faire sourire
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="reasons" value="Parce que tu mérites une soirée douce et belle" checked />
+                Parce que tu mérites une soirée douce et belle
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="reasons" value="Parce que ça peut devenir un souvenir incroyable" />
+                Parce que ça peut devenir un souvenir incroyable
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="reasons" value="Parce que j'ai déjà préparé mon plus beau sourire" />
+                Parce que j'ai déjà préparé mon plus beau sourire
+              </label>
+            </fieldset>
+          </div>
+
+          <div class="form-step" data-step="4">
+            <p class="step-kiss">Étape 5/5 · Dernier petit mot 💌</p>
+            <label for="noteChoice">
+              Petit message pour moi
+              <textarea
+                id="noteChoice"
+                name="note"
+                rows="4"
+                placeholder="Écris ta réponse ici..."
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="button-row">
+            <button type="button" class="secondary-button" id="prevButton">
+              Retour
+            </button>
+            <button type="button" class="primary-button" id="nextButton">
+              Suivant 💫
+            </button>
+            <button type="submit" class="primary-button is-hidden" id="submitButton">
+              Oui, j'accepte 💖
+            </button>
+            <button type="button" class="secondary-button" id="noButton">
+              Je réfléchis 🤭
+            </button>
+          </div>
+        </form>
+
+        <aside class="promise-panel">
+          <span class="floating-sticker">🎁</span>
+          <h2>Ce qui t'attend</h2>
+          <ul>
+            <li>Une attention rien que pour toi 🌹</li>
+            <li>Un repas choisi par madame 🍽️</li>
+            <li>Des photos, des rires et zéro prise de tête 📸</li>
+            <li>Un anniversaire fêté comme il faut 🎂</li>
+          </ul>
+          <div class="mini-note">
+            <span>💘</span>
+            <p>
+              Promis, je m'occupe du programme. Toi, tu viens juste avec ton
+              sourire.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="result-card" id="resultCard" aria-live="polite">
+        <p class="tag">Réponse envoyée dans mon coeur 💘</p>
+        <h2 id="resultTitle">C'est un oui ?</h2>
+        <p id="resultText"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
